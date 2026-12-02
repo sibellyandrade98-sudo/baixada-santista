@@ -1,0 +1,498 @@
+/*ALICE E SIBELLY 1DSEM1*/
+
+body{
+   background-color: #006482;
+   font-family: praia;
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+
+@font-face {
+  font-family: praia;
+  src: url(fontes/praia/Long\ Beach\ -\ \(Demo\)\ hanscostudio.com.ttf);
+}
+
+@font-face {
+  font-family: banana;
+  src: url(fontes/banana/Yellow\ Banana.otf);
+}
+
+.card{
+  width: 50%;
+}
+
+main{
+  background-color: #006482;
+  color: white;
+}
+
+main h1{
+  color: #008583;
+  font-family: praia;
+  padding-top: 2%;
+}
+
+main h3{
+  font-family: praia;
+  padding-top: 2%;
+  color: #6bced4;
+}
+
+.historia{
+  background-color: #008583;
+  color: #F0DFC4;
+  margin-top: 2%;
+  padding-bottom: 3%;
+}
+
+main p{
+  margin: 3%;
+  font-family: banana;
+}
+
+.principal{
+  width: 80%;
+  border-color: #F0DFC4;
+  border-style: dashed;
+}
+
+.per{
+  color:#00A0C4;
+  background-color: #F0DFC4;
+}
+
+.persona{
+ background-color: #006482;
+  font-family: banana;
+}
+
+.pg{
+  width: 80%;
+}
+
+
+/*ADICIONADO APÓS POR SIBELLY*/
+
+#mapacubatao{
+  width: 30%;
+}
+
+#principalcubatao{
+  width: 50%;
+  border-color: #F0DFC4;
+  border-style: dashed;
+}
+
+#bannermongagua{
+  width: 50%;
+  border-color: #F0DFC4;
+  border-style: dashed;
+}
+
+/*LLY - MUDEI O NOME PARA TÍTULO*/
+
+.titulo{
+  background-color:#B3E1D8;
+  border-color: #006482;
+  border-style: solid;
+  height: 50%;
+  padding-bottom: 1%;
+}
+
+.titulo:hover{
+  transition: 1s;
+  background-color: #6bced4;
+}
+
+/*LLY - DIMINUI O BRASAO*/
+
+.brasaocidade_b{
+  background-image: url(img/brasaobertioga.png);
+  width: 350px;
+  height: 350px;
+  border-style: dashed;
+  border-color: #6bced4;
+  border-width: 3px;
+  transition: 1s;
+}
+
+.brasaocidade_sao{
+  background-image: url(img/brasaosaovicente.png);
+  width: 350px;
+  height: 350px;
+  border-style: dashed;
+  border-color: #6bced4;
+  border-width: 3px;
+  transition: 1s;
+}
+
+.brasaocidade_san{
+  background-image: url(img/brasaosantos.png);
+  width: 350px;
+  height: 350px;
+  border-style: dashed;
+  border-color: #6bced4;
+  border-width: 3px;
+  transition: 1s;
+}
+
+.brasaocidade_pe{
+  background-image: url(img/brasaoperuibe.png);
+  width: 350px;
+  height: 350px;
+  border-style: dashed;
+  border-color: #6bced4;
+  border-width: 3px;
+  transition: 1s;
+}
+
+.brasaocidade_pg{
+  background-image: url(img/brasao_pg.png);
+  width: 350px;
+  height: 350px;
+  border-style: dashed;
+  border-color: #6bced4;
+  border-width: 3px;
+  transition: 1s;
+}
+
+.brasaocidade_m{
+  background-image: url(img/brasaomongagua.png);
+  width: 350px;
+  height: 350px;
+  border-style: dashed;
+  border-color: #6bced4;
+  border-width: 3px;
+  transition: 1s;
+}
+
+.brasaocidade_i{
+  background-image: url(img/brasaoitanhaem.png);
+  width: 350px;
+  height: 350px;
+  border-style: dashed;
+  border-color: #6bced4;
+  border-width: 3px;
+  transition: 1s;
+}
+
+.brasaocidade_g{
+  background-image: url(img/brasaoguaruja.png);
+  width: 350px;
+  height: 350px;
+  border-style: dashed;
+  border-color: #6bced4;
+  border-width: 3px;
+  transition: 1s;
+}
+
+.brasaocidade_c{
+  background-image: url(img/brasaodecubatao.png);
+  width: 350px;
+  height: 350px;
+  border-style: dashed;
+  border-color: #6bced4;
+  border-width: 3px;
+  transition: 1s;
+}
+
+/*Hovers cidades*/
+
+.brasaocidade_b:hover{
+  border-color: #00A0C4;
+  border-style: dashed;
+  transition: 1s;
+  background-image: url(img/animalB.png);
+  width: 350px;
+  height: 350px;
+
+}
+
+.brasaocidade_c:hover{
+  border-color: #00A0C4;
+  border-style: dashed;
+  transition: 1s;
+  background-image: url(img/animalC.png);
+  width: 350px;
+  height: 350px;
+}
+
+.brasaocidade_g:hover{
+  border-color: #00A0C4;
+  border-style: dashed;
+  transition: 1s;
+  background-image: url(img/animalG.png);
+  width: 350px;
+  height: 350px;
+}
+
+.brasaocidade_i:hover{
+  border-color: #00A0C4;
+  border-style: dashed;
+  transition: 1s;
+  background-image: url(img/animal.i.png);
+  width: 350px;
+  height: 350px;
+}
+
+.brasaocidade_m:hover{
+  border-color: #00A0C4;
+  border-style: dashed;
+  transition: 1s;
+  background-image: url(img/animaIM.png);
+  width: 350px;
+  height: 350px;
+
+}
+
+.brasaocidade_pe:hover{
+  border-color: #00A0C4;
+  border-style: dashed;
+  transition: 1s;
+  background-image: url(img/animalPE.png);
+  width: 350px;
+  height: 350px;
+
+}
+
+.brasaocidade_pg:hover{
+  border-color: #00A0C4;
+  border-style: dashed;
+  transition: 1s;
+  background-image: url(img/animalPG.png);
+  width: 350px;
+  height: 350px;
+}
+
+.brasaocidade_san:hover{
+  border-color: #00A0C4;
+  border-style: dashed;
+  transition: 1s;
+  background-image: url(img/animalSAN.png);
+  width: 350px;
+  height: 350px;
+}
+
+.brasaocidade_sao:hover{
+  border-color: #00A0C4;
+  border-style: dashed;
+  transition: 1s;
+  background-image: url(img/animalSAO.png);
+  width: 350px;
+  height: 350px;
+
+}
+
+
+
+
+
+
+
+
+
+footer{
+  background-color: #B3E1D8;
+  margin-top: 2%;
+}
+
+.footer2{
+  padding-left: 3%;
+}
+.footertitulo{
+  background-color: #00A0C4;
+  color: #006482;
+}
+
+footer p{
+  font-family: banana;
+  color: #006482;
+}
+
+small{
+  font-family: banana;
+  background-color: #00A0C4;
+  color:#6bced4 ;
+}
+
+.banner-in{
+  width: 1900px;
+  height: 500px;
+  background-image: url(img/banner-dex.png);
+  transition: 2s;
+  border-color: #00A0C4;
+  border-style: dashed;
+  border-width: 5px;
+
+}
+
+.banner-in:hover{
+  width: 1900px;
+  height: 500px;
+  background-image: url(img/baixada-espaco.png);
+  transition: 2s;
+    border-color:#B3E1D8;
+  border-style: dashed;
+  border-width: 5px;
+}
+
+.principal_peru{
+  border-style: dashed;
+  width: 40%;
+ height: 20%;
+ border-color: #F0DFC4;
+}
+
+.mapa{
+  border-style: dashed;
+  width: 60%;
+}
+
+.praiagrande{
+  border-style: dashed;
+  width: 55%;
+}
+
+.itanhaem{
+  border-style: dashed;
+  width: 55%;
+}
+
+.santos-banner{
+  border-style: dashed;
+  width: 55%;
+}
+
+.bannerindex img{
+  margin-top: 2%;
+  border-style: dashed;
+  width: 50%;
+}
+
+.bannerindex h2{
+  margin-top: 2%;
+}
+
+.saomapa{
+  border-style: dashed;
+  margin-top: 2%;
+  color: #F0DFC4;
+}
+
+button{
+  border-style:dashed;
+  border-color:#008583;
+  border-width: 3px;
+  margin-top: 4%;
+  padding: 0;
+}
+
+#butao{
+  background-color: #F0DFC4;
+
+}
+
+a{
+  color:#00A0C4;
+}
+
+.bannersaovicente{
+  width: 50%;
+  border-style: dashed;
+  margin-top: 2%;
+  color: #F0DFC4;
+}
+
+.baixada{
+  background-color: #98d6ff;
+  color: #00A0C4;
+  margin-top: 2%;
+  margin-bottom: 1%;
+  padding-left: 3%;
+  padding-top: 1%;
+  padding-bottom: 1%;
+}
+
+#imgbaixada{
+  width: 70%;
+}
+
+.baixada h3{
+  color: #19505c;
+  margin-top: 2%;
+  margin-bottom: 2%;
+}
+
+.baixada p{
+  margin-top: 1%;
+  margin-left: 1%;
+  margin-right: 1% ;
+  padding-bottom: 2%;
+  font-family: banana;
+}
+
+.inicio p{
+  color: #006482;
+}
+
+.indexbai{
+  background-color: #F0DFC4;
+}
+
+.indexbai h2{
+  color: #00A0C4;
+} 
+
+/*SABERMAIS*/
+.sabermais{
+  background-color: #00A0C4;
+  margin-top: 4%;
+  padding-bottom: 2%;
+  padding-top: 2%;
+  margin-bottom: 0;
+  
+
+}
+
+.sabermais button{
+  color: #00A0C4;
+  border-color: #006482;
+  text-decoration: none;
+  padding: 1%;
+  margin-top: 3%;
+}
+
+.sabermais p{
+  margin-left: 5%;
+  margin-right: 5%;
+}
+
+.sabermais h2{
+  color: #006482;
+  margin-left: 2%;
+  margin-right: 2%;
+  margin-bottom: 0;
+}
+
+.aumentarpref{
+  width: 10%;
+}
+
+a{
+  text-decoration: none;
+}
+
+.bannerindex img{
+  transition: 1s;
+}
+
+.bannerindex img:hover{
+  width: 52%;
+  transition: 1s;
+}
+
+main h6{
+  margin-top: 2%;
+}
